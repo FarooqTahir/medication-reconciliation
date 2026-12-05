@@ -1,0 +1,246 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:md-metformin",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "md-metformin",
+        "status": "completed",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "whenHandedOver": "2026-11-15",
+        "daysSupply": {
+          "value": 30,
+          "unit": "days"
+        },
+        "medicationCodeableConcept": {
+          "text": "Metformin 1000 MG Extended Release Oral Tablet"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet once daily with dinner",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:md-losartan",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "md-losartan",
+        "status": "completed",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "whenHandedOver": "2026-11-10",
+        "daysSupply": {
+          "value": 30,
+          "unit": "days"
+        },
+        "medicationCodeableConcept": {
+          "text": "Losartan Potassium 50 MG Oral Tablet"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet daily",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:md-warfarin",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "md-warfarin",
+        "status": "completed",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "whenHandedOver": "2026-11-18",
+        "daysSupply": {
+          "value": 30,
+          "unit": "days"
+        },
+        "medicationCodeableConcept": {
+          "text": "Warfarin Sodium 5 MG Oral Tablet"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet daily in the evening",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:md-atorvastatin",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "md-atorvastatin",
+        "status": "completed",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "whenHandedOver": "2026-11-12",
+        "daysSupply": {
+          "value": 30,
+          "unit": "days"
+        },
+        "medicationCodeableConcept": {
+          "text": "Atorvastatin 40 MG Oral Tablet"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet at bedtime",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:md-omeprazole",
+      "resource": {
+        "resourceType": "MedicationDispense",
+        "id": "md-omeprazole",
+        "status": "completed",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "whenHandedOver": "2026-11-25",
+        "daysSupply": {
+          "value": 30,
+          "unit": "days"
+        },
+        "medicationCodeableConcept": {
+          "text": "Omeprazole 20 MG Delayed Release Oral Capsule"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Take 1 capsule daily",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

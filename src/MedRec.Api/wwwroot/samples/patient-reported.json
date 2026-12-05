@@ -1,0 +1,227 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:ms-metformin",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "ms-metformin",
+        "status": "active",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "effectiveDateTime": "2026-11-28",
+        "medicationCodeableConcept": {
+          "text": "metformin 1000 mg ER tablet"
+        },
+        "dosage": [
+          {
+            "text": "one tablet with dinner",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ms-lisinopril",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "ms-lisinopril",
+        "status": "active",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "effectiveDateTime": "2026-11-28",
+        "medicationCodeableConcept": {
+          "text": "lisinopril 20mg tablet"
+        },
+        "dosage": [
+          {
+            "text": "one a day",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ms-warfarin",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "ms-warfarin",
+        "status": "active",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "effectiveDateTime": "2026-11-28",
+        "medicationCodeableConcept": {
+          "text": "warfarin 5 mg tablet"
+        },
+        "dosage": [
+          {
+            "text": "one every evening",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ms-atorvastatin",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "ms-atorvastatin",
+        "status": "active",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "effectiveDateTime": "2026-11-28",
+        "medicationCodeableConcept": {
+          "text": "atorvastatin 40 mg tablet"
+        },
+        "dosage": [
+          {
+            "text": "one at night",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:ms-ibuprofen",
+      "resource": {
+        "resourceType": "MedicationStatement",
+        "id": "ms-ibuprofen",
+        "status": "active",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "effectiveDateTime": "2026-11-28",
+        "medicationCodeableConcept": {
+          "text": "ibuprofen 400 mg tablet"
+        },
+        "dosage": [
+          {
+            "text": "one as needed for knee pain, up to three a day",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "asNeededBoolean": true,
+            "timing": {
+              "repeat": {
+                "frequency": 3,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

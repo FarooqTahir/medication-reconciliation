@@ -1,0 +1,27 @@
+{
+  "note": "A small example table for the demo. It is not a clinical knowledge base.",
+  "classes": {
+    "lisinopril": "ACE inhibitor",
+    "enalapril": "ACE inhibitor",
+    "losartan": "ARB",
+    "valsartan": "ARB",
+    "warfarin": "Anticoagulant",
+    "apixaban": "Anticoagulant",
+    "rivaroxaban": "Anticoagulant",
+    "insulin glargine": "Insulin",
+    "ibuprofen": "NSAID",
+    "naproxen": "NSAID",
+    "atorvastatin": "Statin",
+    "simvastatin": "Statin",
+    "metformin": "Biguanide",
+    "omeprazole": "Proton pump inhibitor",
+    "pantoprazole": "Proton pump inhibitor",
+    "amoxicillin": "Antibiotic",
+    "metoprolol": "Beta blocker"
+  },
+  "highAlertClasses": ["Anticoagulant", "Insulin"],
+  "pairRules": [
+    { "classes": ["ACE inhibitor", "ARB"], "severity": "High", "reason": "ACE inhibitor and ARB together (dual RAAS blockade)" },
+    { "classes": ["NSAID", "Anticoagulant"], "severity": "High", "reason": "NSAID with an anticoagulant raises bleeding risk" }
+  ]
+}

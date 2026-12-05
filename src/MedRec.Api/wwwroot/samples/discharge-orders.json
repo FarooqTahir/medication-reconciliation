@@ -1,0 +1,304 @@
+{
+  "resourceType": "Bundle",
+  "type": "collection",
+  "entry": [
+    {
+      "fullUrl": "urn:uuid:mr-metformin",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-metformin",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "authoredOn": "2026-12-01",
+        "medicationCodeableConcept": {
+          "text": "Metformin 500 MG Extended Release Oral Tablet",
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "860975",
+              "display": "Metformin 500 MG Extended Release Oral Tablet"
+            }
+          ]
+        },
+        "dosageInstruction": [
+          {
+            "text": "Take 2 tablets by mouth once daily with dinner",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 2,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:mr-lisinopril",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-lisinopril",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "authoredOn": "2026-12-01",
+        "medicationCodeableConcept": {
+          "text": "Lisinopril 10 MG Oral Tablet",
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "314076",
+              "display": "Lisinopril 10 MG Oral Tablet"
+            }
+          ]
+        },
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet by mouth once daily",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:mr-apixaban",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-apixaban",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "authoredOn": "2026-12-01",
+        "medicationCodeableConcept": {
+          "text": "Apixaban 5 MG Oral Tablet",
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "1364445",
+              "display": "Apixaban 5 MG Oral Tablet"
+            }
+          ]
+        },
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet by mouth twice daily",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 2,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:mr-atorvastatin",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-atorvastatin",
+        "status": "active",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "authoredOn": "2026-12-01",
+        "medicationCodeableConcept": {
+          "text": "Atorvastatin 40 MG Oral Tablet",
+          "coding": [
+            {
+              "system": "http://www.nlm.nih.gov/research/umls/rxnorm",
+              "code": "617311",
+              "display": "Atorvastatin 40 MG Oral Tablet"
+            }
+          ]
+        },
+        "dosageInstruction": [
+          {
+            "text": "Take 1 tablet by mouth at bedtime",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:mr-omeprazole",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-omeprazole",
+        "status": "stopped",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "authoredOn": "2026-12-01",
+        "medicationCodeableConcept": {
+          "text": "Omeprazole 20 MG Delayed Release Oral Capsule"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Take 1 capsule by mouth daily before breakfast",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 1,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "urn:uuid:mr-amoxicillin",
+      "resource": {
+        "resourceType": "MedicationRequest",
+        "id": "mr-amoxicillin",
+        "status": "completed",
+        "intent": "order",
+        "subject": {
+          "reference": "Patient/pat-1"
+        },
+        "authoredOn": "2026-11-20",
+        "medicationCodeableConcept": {
+          "text": "Amoxicillin 500 MG Oral Capsule"
+        },
+        "dosageInstruction": [
+          {
+            "text": "Take 1 capsule three times daily for 7 days",
+            "route": {
+              "coding": [
+                {
+                  "system": "http://snomed.info/sct",
+                  "code": "26643006",
+                  "display": "Oral"
+                }
+              ]
+            },
+            "timing": {
+              "repeat": {
+                "frequency": 3,
+                "period": 1,
+                "periodUnit": "d"
+              }
+            },
+            "doseAndRate": [
+              {
+                "doseQuantity": {
+                  "value": 1,
+                  "unit": "tablet"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
