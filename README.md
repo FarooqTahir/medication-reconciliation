@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/FarooqTahir/medication-reconciliation/actions/workflows/ci.yml/badge.svg)](https://github.com/FarooqTahir/medication-reconciliation/actions/workflows/ci.yml)
 
-Compares a patient's admission or discharge orders with what they were actually taking, read from FHIR, and flags every difference for a clinician to resolve: medications left out of the plan, dose changes, drugs stopped in the plan but still being filled, duplicate drugs in the same class and risky combinations across sources. It can return the result as a FHIR `List`.
+Compares a patient's admission or discharge orders with what they were actually taking, read from FHIR, and flags every difference for a clinician to resolve. It catches medications left out of the plan, dose changes, drugs stopped in the plan but still being filled, two active drugs from the same class, and risky combinations across sources. The result can also come back as a FHIR `List`.
 
 All data is synthetic. It supports a clinician's review and does not make clinical decisions.
 
@@ -26,7 +26,7 @@ The information usually exists, but it is spread across sources that disagree. O
 | `HistoryDisagrees` | Medium | Two history sources report different doses |
 | `RouteMismatch` | Medium | Oral in one source, intravenous in another |
 | `TherapeuticDuplication` | High for blood thinners, otherwise Medium | Warfarin and apixaban both active |
-| `ClassCombination` | From the rule | ACE inhibitor with ARB, NSAID with an anticoagulant |
+| `ClassCombination` | Set per rule, both sample rules are High | ACE inhibitor with ARB, NSAID with an anticoagulant |
 
 Doses are compared as mg per day. A pharmacy fill counts as current until its days supply plus 30 days has passed.
 
